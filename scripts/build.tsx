@@ -23,7 +23,7 @@ fs.copySync(
 // copy icon style
 const { iconStyles } = await import('@ant-design/icons/es/utils')
 fs.outputFile(
-  path.join(componentDir, 'icon', 'style.scss'),
+  path.join(componentDir, 'icon', 'icon.scss'),
   await format(iconStyles)
 )
 
