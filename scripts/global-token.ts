@@ -1,6 +1,7 @@
 import { theme } from 'antd';
+// import formatToken from 'antd/lib/theme/util/alias';
 
-const { default: formatToken } = await import('antd/es/theme/util/alias');
+const { default: formatToken } = await import('antd/lib/theme/util/alias');
 
 // SeedToken > Derivative (algorithm) > AliasToken
 

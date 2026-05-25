@@ -1,7 +1,7 @@
 import { theme } from 'antd';
 
-const { initComponentToken, initInputToken } = await import('antd/es/input/style/token');
-const { prepareComponentToken } = await import('antd/es/button/style/token');
+const { initComponentToken, initInputToken } = await import('antd/lib/input/style/token');
+const { prepareComponentToken } = await import('antd/lib/button/style/token');
 
 const designToken = theme.getDesignToken({
   token: { colorPrimary: '#eb2f96', },
